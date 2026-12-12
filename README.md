@@ -1,4 +1,4 @@
-Hi, I'm Yash. I'm building Nexus, AI workers that run on a company's own PCs and learn how that company works from every job.
+Hi, I'm Yash. I built the Nexus, AI workers that run on a company's own PCs and learn how that company works from every job.
 
 Most of my code right now lives in private repos for Nexus.
 
